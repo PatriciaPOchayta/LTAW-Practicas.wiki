@@ -25,6 +25,9 @@
 
 
  
-*(Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos)  
+## Equipo utilizado para la realización de las prácticas:  
+* Virtual Studio Code  
+* Hardware  
+  
 *(Enlaces: Recopilación de enlaces externos que consideres importantes relacionados con la información contenida en esta página principal)  
 *(Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. Yo en mis documentaciones utilizo la licencia libre CC-BY-SA))
