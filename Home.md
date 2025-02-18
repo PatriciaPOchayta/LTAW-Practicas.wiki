@@ -3,10 +3,10 @@
 ![](https://github.com/PatriciaPOchayta/LTAW-Practicas/blob/main/P0/Portada.svg)
 
 ## Indice de contenido:   
-* [CV](#https://github.com/PatriciaPOchayta/LTAW-Practicas/wiki/Home/_edit#cv)
-* [Equipo utilizado para la realizacion de las practicas](#P1)   
-* [Enlces](#P2)  
-* [Licencia](#P3)   
+* [CV](#CV)
+* [Equipo utilizado](#Equipoutilizadoparalarealizacióndelasprácticas)  
+* [Enlaces](#Enlaces)  
+* [Licencia](#Licencia)   
 
 
 ## CV
@@ -25,7 +25,7 @@
 
 
  
-## Equipo utilizado para la realización de las prácticas:  
+## Equipo utilizado para la realización de las prácticas
 |         | Lunes | Mart | Mierc| Juev |
 |---------|-------|------|------|------|
 |  9:00   |       |Ingles|      |Quimica|
