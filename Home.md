@@ -1,9 +1,9 @@
 
 # WIKI Patricia P Ochayta  
-![](https://cdn-icons-png.flaticon.com/512/6214/6214743.png)
+![](https://github.com/PatriciaPOchayta/LTAW-Practicas/blob/main/P0/Portada.svg)
 
 ## Indice de contenido:   
-* [CV](#P0)
+* [CV](#https://github.com/PatriciaPOchayta/LTAW-Practicas/wiki/Home/_edit#cv)
 * [Equipo utilizado para la realizacion de las practicas](#P1)   
 * [Enlces](#P2)  
 * [Licencia](#P3)   
