@@ -25,12 +25,16 @@
 
 
  
-## Equipo
-|         | Lunes | Mart | Mierc| Juev |
-|---------|-------|------|------|------|
-|  9:00   |       |Ingles|      |Quimica|
-|  11:00  | Mates |Fisica|      |      |
-|  13:00  |       |      |      |Lengua|
+## Equipo  
+|                 |            Procesador 	      |  RAM |    Sistema Operativo |    Gráficos    |
+|-----------------|----------------------------------|-------|---------------------|-----------------|
+|  HP Pavilion 	  | Intel core i5-8500 CPU @3.00GHz  |8 GB   | UBUNTU 	           |UHD Graphics 630| 
+|  MSI 	          | Intel core i7-8700 CPU @3.70GHz  |32 GB  | Mac                 | NVIDIA GEFORCE 1080     |
+
+
+ 	
+		
+ 	 	
 
   
 ## Enlaces  
