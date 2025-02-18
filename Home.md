@@ -1,5 +1,7 @@
 
-# WIKI Patricia P Ochayta   
+# WIKI Patricia P Ochayta  
+![](https://cdn-icons-png.flaticon.com/512/6214/6214743.png)
+
 ## Indice de contenido:   
 * [P0](#P0)
 * [P1](#P1)   
@@ -8,8 +10,8 @@
 * [P4](#P4)  
 * [P5](#P5)  
 
-## Patricia Perez Ochayta ![](https://cdn-icons-png.flaticon.com/512/6214/6214743.png)
 
+## CV
 ### Estudiante de Ingenieria en Sistemas Audiovisuales y Multimedia  
 #### Idiomas  
 * Ingles (C1)
@@ -29,5 +31,7 @@
 * Virtual Studio Code  
 * Hardware  
   
-*(Enlaces: Recopilación de enlaces externos que consideres importantes relacionados con la información contenida en esta página principal)  
-*(Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. Yo en mis documentaciones utilizo la licencia libre CC-BY-SA))
+## Enlaces  
+
+## Licencia  
+* ![](Licencia.png) 
