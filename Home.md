@@ -3,12 +3,10 @@
 ![](https://cdn-icons-png.flaticon.com/512/6214/6214743.png)
 
 ## Indice de contenido:   
-* [P0](#P0)
-* [P1](#P1)   
-* [P2](#P2)  
-* [P3](#P3)  
-* [P4](#P4)  
-* [P5](#P5)  
+* [CV](#P0)
+* [Equipo utilizado para la realizacion de las practicas](#P1)   
+* [Enlces](#P2)  
+* [Licencia](#P3)   
 
 
 ## CV
@@ -39,4 +37,4 @@
 * [ISAM](https://www.urjc.es/universidad/calidad/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
 
 ## Licencia  
-* ![](Licencia.png) 
+![](https://github.com/PatriciaPOchayta/LTAW-Practicas/blob/main/P0/Licencia.png) 
