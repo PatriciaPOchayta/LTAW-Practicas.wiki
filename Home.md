@@ -28,8 +28,12 @@
 
  
 ## Equipo utilizado para la realización de las prácticas:  
-* Virtual Studio Code  
-* Hardware  
+|         | Lunes | Mart | Mierc| Juev |
+|---------|-------|------|------|------|
+|  9:00   |       |Ingles|      |Quimica|
+|  11:00  | Mates |Fisica|      |      |
+|  13:00  |       |      |      |Lengua|
+
   
 ## Enlaces  
 * [ISAM](https://www.urjc.es/universidad/calidad/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
