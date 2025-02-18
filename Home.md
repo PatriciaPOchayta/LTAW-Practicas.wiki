@@ -4,7 +4,7 @@
 
 ## Indice de contenido:   
 * [CV](#CV)
-* [Equipo utilizado](#Equipoutilizadoparalarealizacióndelasprácticas)  
+* [Equipo utilizado para la realización de las prácticas](#Equipo)  
 * [Enlaces](#Enlaces)  
 * [Licencia](#Licencia)   
 
@@ -25,7 +25,7 @@
 
 
  
-## Equipo utilizado para la realización de las prácticas
+## Equipo
 |         | Lunes | Mart | Mierc| Juev |
 |---------|-------|------|------|------|
 |  9:00   |       |Ingles|      |Quimica|
