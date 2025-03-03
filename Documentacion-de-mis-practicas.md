@@ -1,7 +1,5 @@
 
 
-(Enlace pagina principal)
-
 # Practica 1  
 # Practica 2  
 # Practica 3  
