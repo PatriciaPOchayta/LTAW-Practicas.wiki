@@ -1,5 +1,3 @@
-
-
 # Practica 1  
 ## Documentación Técnica - Tienda Online "The Lucky Dog"
 
@@ -31,7 +29,4 @@ http://localhost:8001
 - Diseño con styles.css, fondo personalizado y cajas estilizadas.
 
 
-# Practica 2  
-# Practica 3  
-# Practica 4  
-# Practica 5  
+
